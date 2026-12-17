@@ -4,14 +4,14 @@ Welcome to the documentation for the Arduino ROV thrust-control system.
 
 ## Start Here
 
-- [Getting Started](Getting-Started.md)
-- [Hardware Reference](Hardware.md)
-- [Firmware Overview](Firmware.md)
-- [Controls and Arm/Disarm Behavior](Controls.md)
-- [Safety Procedures](Safety.md)
-- [Proof-of-Concept Programs](Proof-of-Concepts.md)
-- [Calibration Guide](Calibration.md)
-- [Development Roadmap](Roadmap.md)
+- [Getting Started](Getting-Started)
+- [Hardware Reference](Hardware)
+- [Firmware Overview](Firmware)
+- [Controls and Arm/Disarm Behavior](Controls)
+- [Safety Procedures](Safety)
+- [Proof-of-Concept Programs](Proof-of-Concepts)
+- [Calibration Guide](Calibration)
+- [Development Roadmap](Roadmap)
 
 ## Project Summary
 
